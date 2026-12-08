@@ -1,3 +1,7 @@
+@import url('https://bunny.net|dancing-script:700|josefin-sans:400,600,700&display=swap');
+:root {
+    color-scheme: light only;
+}
 * {
     margin: 0;
     padding: 0;
@@ -9,7 +13,7 @@ html {
 }
 
 body {
-    font-family: 'Josefin Sans', Arial, sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     background-color: #dbeeff;
     background-image:
         radial-gradient(at 15% 15%, rgba(122, 198, 255, 0.85) 0px, transparent 55%),
@@ -43,7 +47,7 @@ header {
 header h1 {
     color: #02208d;
     font-size: 40px;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
     text-shadow: 2px 2px #04105042;
     margin-bottom: 4px;
     text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #c5c1d4, 0 0 40px #00acfc, 0 0 50px #0e76ca, 0 0 60px #eff0ff, 0 0 70px #aebbf7;
@@ -52,12 +56,12 @@ header h1 {
 header p {
     color: #041d75;
     font-size: 18px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 .hero {
     text-align: center;
     padding: 60px 20px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 
 .hero .container {
@@ -90,7 +94,7 @@ header p {
     margin: 0 auto 25px;
     font-size: 17px;
     color: #011147;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
     text-shadow: 2px 2px #04105042;
 }
 
@@ -148,7 +152,8 @@ section > .container > p {
     margin: 0 auto 20px;
     text-align: center;
     color: #0f33aa;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
+
     text-shadow: 2px 2px #98a3d479;
 }
 .scenario, .barrier-info {
@@ -232,7 +237,8 @@ section > .container > p {
     text-align: center;
     font-size: 40px;
     margin-bottom: 12px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
+
     text-shadow: 2px 2px #3b393944;
     font-style: italic;
 }
@@ -327,7 +333,8 @@ section > .container > p {
     text-align: center;
     font-size: 30px;
     margin-bottom: 12px;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+
     text-shadow: 2px 2px #04105042;
 }
 
@@ -394,7 +401,7 @@ section > .container > p {
     margin-bottom: 18px;
     color: #011557;
     font-size: 15px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font-style: italic;
 }
 
@@ -439,7 +446,7 @@ section > .container > p {
     text-align: center;
     font-size: 40px;
     margin-bottom: 12px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font-style: italic;
     text-shadow: 2px 2px #83838880;
 }
@@ -467,7 +474,7 @@ section > .container > p {
     color: #011157;
     font-size: 22px;
     margin-bottom: 12px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font-style: italic;
     text-shadow: 2px 2px #83838850;
 }
@@ -477,13 +484,13 @@ section > .container > p {
     text-align: left;
     color: #1e2438;
     margin-bottom: 12px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 
 #first-step ul {
     margin-left: 22px;
     color: #021450;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font:20px;
 }
 
@@ -518,7 +525,7 @@ section p{
     color: #320291;
     font-size: 30px;
     margin-bottom: 15px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font-style: italic;
 }
 .scenario p{
@@ -538,7 +545,7 @@ section p{
     text-align: center;
     color: #290270;
     margin-top: 40px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 .barrier-info{
     background: rgba(255, 255, 255, 0.55);
@@ -547,15 +554,16 @@ section p{
     border: 1px solid rgba(255, 255, 255, 0.7);
     box-shadow: 0 8px 24px rgba(81, 65, 111, 0.08);
     border-radius: 16px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 .barrier-info p{
     text-align: left;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 #barriers h2 {
     color: #041d75;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+
     font-size: 40px;
 }
 #quiz-section {
@@ -567,7 +575,8 @@ section p{
     text-align: center;
     font-size: 60px;
     margin-bottom: 10px;
-    font-family: 'Brush Script MT', cursive;
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+
     text-shadow: 2px 2px #8d888863;
 }
 
@@ -575,7 +584,7 @@ section p{
     text-align: center;
     color: #031964;
     margin-bottom: 28px;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 
 
@@ -602,7 +611,7 @@ section p{
     font-size: 19px;
     margin-bottom: 12px;
     text-align: left;
-        font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
     font-style: italic;
 }
 
@@ -616,7 +625,7 @@ section p{
     color: #1e2438;
     text-align: left;
     transition: background-color 0.15s ease;
-    font-family: 'Trebuchet MS', sans-serif;
+    font-family: 'Josefin Sans', sans-serif;
 }
 
 .quiz-question label:hover {
@@ -679,7 +688,8 @@ section p{
     text-align: center;
     font-size: 30px;
     margin-bottom: 10px;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+
 }
 
 #references .section-intro {
@@ -709,7 +719,8 @@ section p{
     font-size: 15px;
     overflow-wrap: break-word;
     word-wrap: break-word;
-    font-family: 'Lucida Handwriting';
+    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+
 }
 
 .reference-list p:last-child {
