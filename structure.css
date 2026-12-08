@@ -48,7 +48,8 @@ header {
 header h1 {
     color: #02208d;
     font-size: 40px;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+    font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
     text-shadow: 2px 2px #04105042;
     margin-bottom: 4px;
     text-shadow: 0 0 10px #fff, 0 0 20px #fff, 0 0 30px #c5c1d4, 0 0 40px #00acfc, 0 0 50px #0e76ca, 0 0 60px #eff0ff, 0 0 70px #aebbf7;
@@ -95,7 +96,8 @@ header p {
     margin: 0 auto 25px;
     font-size: 17px;
     color: #011147;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
     text-shadow: 2px 2px #04105042;
 }
 
@@ -334,7 +336,8 @@ section > .container > p {
     text-align: center;
     font-size: 30px;
     margin-bottom: 12px;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+   font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
 
     text-shadow: 2px 2px #04105042;
 }
@@ -563,7 +566,8 @@ section p{
 }
 #barriers h2 {
     color: #041d75;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
 
     font-size: 40px;
 }
@@ -576,7 +580,8 @@ section p{
     text-align: center;
     font-size: 60px;
     margin-bottom: 10px;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+    font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
 
     text-shadow: 2px 2px #8d888863;
 }
@@ -689,7 +694,8 @@ section p{
     text-align: center;
     font-size: 30px;
     margin-bottom: 10px;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
 
 }
 
@@ -720,7 +726,8 @@ section p{
     font-size: 15px;
     overflow-wrap: break-word;
     word-wrap: break-word;
-    font-family: 'Dancing Script', 'Segoe Script', 'Apple Chancery', serif;
+    font-family: 'Snell Roundhand', 'Segoe Script', 'Apple Chancery', Georgia, serif;
+font-style: italic;
 
 }
 
